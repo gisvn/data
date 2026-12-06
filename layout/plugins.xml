@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <plugins>
-  <pyqgis_plugin name="RS GIS Forest" version="1.1.9.0" plugin_id="2664306">
+  <pyqgis_plugin name="RS GIS Forest" version="1.1.9.1" plugin_id="2664306">
     <description><![CDATA[Bộ công cụ GIS lâm nghiệp: số hóa kiểu MapInfo, node, Combine, Enclose, Buffer, chuyển đổi TAB/SHP, font TCVN3/VNI, CRS VN-2000, Excel, nhãn, ký hiệu LDLR, EUDR, Atlas...]]></description>
     <about><![CDATA[RS GIS Forest - bộ công cụ hỗ trợ thành lập bản đồ chuyên ngành lâm nghiệp trên QGIS. Thanh công cụ "Công cụ Bản đồ", "RS - Hỗ trợ số hóa bản đồ" và menu RS FOREST.]]></about>
-    <version>1.1.9.0</version>
+    <version>1.1.9.1</version>
     <trusted>False</trusted>
     <qgis_minimum_version>3.22</qgis_minimum_version>
     <qgis_maximum_version>3.99</qgis_maximum_version>
     <homepage>https://gisvn.github.io/data/layout</homepage>
-    <file_name>RS_GIS_Forest.1.1.9.0.zip</file_name>
+    <file_name>RS_GIS_Forest.1.1.9.1.zip</file_name>
     <icon>https://gisvn.github.io/data/layout/icon.png</icon>
     <author_name><![CDATA[RS GIS]]></author_name>
-    <download_url>https://gisvn.github.io/data/layout/RS_GIS_Forest.1.1.9.0.zip</download_url>
+    <download_url>https://gisvn.github.io/data/layout/RS_GIS_Forest.1.1.9.1.zip</download_url>
     <uploaded_by><![CDATA[RS GIS]]></uploaded_by>
-    <create_date>2026-12-05T08:59:44Z</create_date>
-    <update_date>2026-12-05T08:59:44Z</update_date>
+    <create_date>2026-12-06T13:57:57Z</create_date>
+    <update_date>2026-12-06T13:57:57Z</update_date>
     <experimental>False</experimental>
     <deprecated>False</deprecated>
     <tracker>https://gisvn.github.io/data/layout</tracker>
@@ -25,8 +25,8 @@
     <rating_votes>0</rating_votes>
     <external_dependencies></external_dependencies>
     <server>False</server>
-    <changelog><![CDATA[Tích hợp tính năng xây dựng WebGIS trưc tuyến quản lý cơ sở dữ liệu năm 2026]]></changelog>
-    <sha256>98299ebeca2f9e7c235670793f89e93717626f68105c5dfcc680fb053715c30d</sha256>
+    <changelog><![CDATA[Tích hợp tính năng xây dựng WebGIS trực tuyến tự động]]></changelog>
+    <sha256>0f47b1831352f3b0977f0b75d6ef230efc1a40c6a1afc80cc11167507859afcb</sha256>
     <python_tags>cp311,cp312</python_tags>
   </pyqgis_plugin>
 </plugins>
