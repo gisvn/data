@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <plugins>
-  <pyqgis_plugin name="RS GIS Forest" version="1.1.9.7" plugin_id="2664306">
+  <pyqgis_plugin name="RS GIS Forest" version="1.1.9.8" plugin_id="2664306">
     <description><![CDATA[Bộ công cụ GIS lâm nghiệp: số hóa kiểu MapInfo, node, Combine, Enclose, Buffer, chuyển đổi TAB/SHP, font TCVN3/VNI, CRS VN-2000, Excel, nhãn, ký hiệu LDLR, EUDR, Atlas...]]></description>
     <about><![CDATA[RS GIS Forest - bộ công cụ hỗ trợ thành lập bản đồ chuyên ngành lâm nghiệp trên QGIS. Thanh công cụ "Công cụ Bản đồ", "RS - Hỗ trợ số hóa bản đồ" và menu RS FOREST.]]></about>
-    <version>1.1.9.7</version>
+    <version>1.1.9.8</version>
     <trusted>False</trusted>
     <qgis_minimum_version>3.22</qgis_minimum_version>
     <qgis_maximum_version>3.99</qgis_maximum_version>
     <homepage>https://gisvn.github.io/data/layout</homepage>
-    <file_name>RS_GIS_Forest.1.1.9.7.zip</file_name>
+    <file_name>RS_GIS_Forest.1.1.9.8.zip</file_name>
     <icon>https://gisvn.github.io/data/layout/icon.png</icon>
     <author_name><![CDATA[RS GIS]]></author_name>
-    <download_url>https://gisvn.github.io/data/layout/RS_GIS_Forest.1.1.9.7.zip</download_url>
+    <download_url>https://gisvn.github.io/data/layout/RS_GIS_Forest.1.1.9.8.zip</download_url>
     <uploaded_by><![CDATA[RS GIS]]></uploaded_by>
-    <create_date>2026-12-07T07:36:42Z</create_date>
-    <update_date>2026-12-07T07:36:42Z</update_date>
+    <create_date>2026-12-08T07:56:00Z</create_date>
+    <update_date>2026-12-08T07:56:00Z</update_date>
     <experimental>False</experimental>
     <deprecated>False</deprecated>
     <tracker>https://gisvn.github.io/data/layout</tracker>
@@ -25,8 +25,8 @@
     <rating_votes>0</rating_votes>
     <external_dependencies></external_dependencies>
     <server>False</server>
-    <changelog><![CDATA[Cập nhập và vá lỗi Layout bản đồ tự động]]></changelog>
-    <sha256>fdf3a74566f738c07d13eb882cfb5c2a16c0f25e5b1b0c393fd77b412b122685</sha256>
+    <changelog><![CDATA[Tích hợp tính năng TRÍCH LỤC THỬA ĐẤT VÀ CAM KẾT KHÔNG TRANH CHẤP]]></changelog>
+    <sha256>c554b32fb07a6a59489df32158e0020efec78c7a527b287a99c5a4df9fda929d</sha256>
     <python_tags>cp311,cp312</python_tags>
   </pyqgis_plugin>
 </plugins>
