@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <plugins>
-  <pyqgis_plugin name="RS GIS Forest" version="1.1.9.9" plugin_id="2664306">
+  <pyqgis_plugin name="RS GIS Forest" version="1.1.2.0" plugin_id="2664306">
     <description><![CDATA[Bộ công cụ GIS lâm nghiệp: số hóa kiểu MapInfo, node, Combine, Enclose, Buffer, chuyển đổi TAB/SHP, font TCVN3/VNI, CRS VN-2000, Excel, nhãn, ký hiệu LDLR, EUDR, Atlas...]]></description>
     <about><![CDATA[RS GIS Forest - bộ công cụ hỗ trợ thành lập bản đồ chuyên ngành lâm nghiệp trên QGIS. Thanh công cụ "Công cụ Bản đồ", "RS - Hỗ trợ số hóa bản đồ" và menu RS FOREST.]]></about>
-    <version>1.1.9.9</version>
+    <version>1.1.2.0</version>
     <trusted>False</trusted>
     <qgis_minimum_version>3.22</qgis_minimum_version>
     <qgis_maximum_version>3.99</qgis_maximum_version>
     <homepage>https://gisvn.github.io/data/layout</homepage>
-    <file_name>RS_GIS_Forest.1.1.9.9.zip</file_name>
+    <file_name>RS_GIS_Forest.1.1.2.0.zip</file_name>
     <icon>https://gisvn.github.io/data/layout/icon.png</icon>
     <author_name><![CDATA[RS GIS]]></author_name>
-    <download_url>https://gisvn.github.io/data/layout/RS_GIS_Forest.1.1.9.9.zip</download_url>
+    <download_url>https://gisvn.github.io/data/layout/RS_GIS_Forest.1.1.2.0.zip</download_url>
     <uploaded_by><![CDATA[RS GIS]]></uploaded_by>
-    <create_date>2026-12-08T09:13:30Z</create_date>
-    <update_date>2026-12-08T09:13:30Z</update_date>
+    <create_date>2026-12-08T13:58:42Z</create_date>
+    <update_date>2026-12-08T13:58:42Z</update_date>
     <experimental>False</experimental>
     <deprecated>False</deprecated>
     <tracker>https://gisvn.github.io/data/layout</tracker>
@@ -25,8 +25,8 @@
     <rating_votes>0</rating_votes>
     <external_dependencies></external_dependencies>
     <server>False</server>
-    <changelog><![CDATA[Cập nhập tính năng trích lục các loại sơ đồ thửa đất]]></changelog>
-    <sha256>65fc5ffbcb41124bb479d98507f9b3d3348f2304ead4ef2374c2ab0e4a36d778</sha256>
+    <changelog><![CDATA[Tích hợp tính năng trích xuất sơ đồ vị trí]]></changelog>
+    <sha256>6a4bc43153199678e7e3291adccf4e99fda20d3ff336d347a181315a4e560cea</sha256>
     <python_tags>cp311,cp312</python_tags>
   </pyqgis_plugin>
 </plugins>
