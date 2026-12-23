@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <plugins>
-  <pyqgis_plugin name="RS GIS Forest" version="1.2.1.9" plugin_id="2664306">
+  <pyqgis_plugin name="RS GIS Forest" version="1.2.2.0" plugin_id="2664306">
     <description><![CDATA[Bộ công cụ GIS lâm nghiệp: số hóa kiểu MapInfo, node, Combine, Enclose, Buffer, chuyển đổi TAB/SHP, font TCVN3/VNI, CRS VN-2000, Excel, nhãn, ký hiệu LDLR, EUDR, Atlas...]]></description>
     <about><![CDATA[RS GIS Forest - bộ công cụ hỗ trợ thành lập bản đồ chuyên ngành lâm nghiệp trên QGIS. Thanh công cụ "Công cụ Bản đồ", "RS - Hỗ trợ số hóa bản đồ" và menu RS FOREST.]]></about>
-    <version>1.2.1.9</version>
+    <version>1.2.2.0</version>
     <trusted>False</trusted>
     <qgis_minimum_version>3.22</qgis_minimum_version>
     <qgis_maximum_version>3.99</qgis_maximum_version>
     <homepage>https://gisvn.github.io/data/layout</homepage>
-    <file_name>RS_GIS_Forest.1.2.1.9.zip</file_name>
+    <file_name>RS_GIS_Forest.1.2.2.0.zip</file_name>
     <icon>https://gisvn.github.io/data/layout/icon.png</icon>
     <author_name><![CDATA[RS GIS]]></author_name>
-    <download_url>https://gisvn.github.io/data/layout/RS_GIS_Forest.1.2.1.9.zip</download_url>
+    <download_url>https://gisvn.github.io/data/layout/RS_GIS_Forest.1.2.2.0.zip</download_url>
     <uploaded_by><![CDATA[RS GIS]]></uploaded_by>
-    <create_date>2026-12-23T08:07:08Z</create_date>
-    <update_date>2026-12-23T08:07:08Z</update_date>
+    <create_date>2026-12-23T08:26:54Z</create_date>
+    <update_date>2026-12-23T08:26:54Z</update_date>
     <experimental>False</experimental>
     <deprecated>False</deprecated>
     <tracker>https://gisvn.github.io/data/layout</tracker>
@@ -25,8 +25,8 @@
     <rating_votes>0</rating_votes>
     <external_dependencies></external_dependencies>
     <server>False</server>
-    <changelog><![CDATA[Tích hợp tính năng xuất hồ sơ, bảng biểu diễn biến rừng theo Theo thông tư 63/2026 mới nhất]]></changelog>
-    <sha256>c48e41861764a79f387784496d621190666a2666c566f2f896bc2afd205fa287</sha256>
+    <changelog><![CDATA[Tích hợp tính năng xuất hồ sơ, bảng biểu diễn biến rừng theo TT63 năm 2026 mới nhất hiện nay]]></changelog>
+    <sha256>c7cce1c7ba4110bcf0c9299a420895752274a5a5ecf4977d02c7465cfc214184</sha256>
     <python_tags>cp311,cp312</python_tags>
   </pyqgis_plugin>
 </plugins>
