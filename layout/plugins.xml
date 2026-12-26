@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <plugins>
-  <pyqgis_plugin name="RS GIS Forest" version="1.2.2.8" plugin_id="2664306">
+  <pyqgis_plugin name="RS GIS Forest" version="1.2.2.9" plugin_id="2664306">
     <description><![CDATA[Bộ công cụ GIS lâm nghiệp: số hóa kiểu MapInfo, node, Combine, Enclose, Buffer, chuyển đổi TAB/SHP, font TCVN3/VNI, CRS VN-2000, Excel, nhãn, ký hiệu LDLR, EUDR, Atlas...]]></description>
     <about><![CDATA[RS GIS Forest - bộ công cụ hỗ trợ thành lập bản đồ chuyên ngành lâm nghiệp trên QGIS. Thanh công cụ "Công cụ Bản đồ", "RS - Hỗ trợ số hóa bản đồ" và menu RS FOREST.]]></about>
-    <version>1.2.2.8</version>
+    <version>1.2.2.9</version>
     <trusted>False</trusted>
     <qgis_minimum_version>3.22</qgis_minimum_version>
     <qgis_maximum_version>3.99</qgis_maximum_version>
     <homepage>https://gisvn.github.io/data/layout</homepage>
-    <file_name>RS_GIS_Forest.1.2.2.8.zip</file_name>
+    <file_name>RS_GIS_Forest.1.2.2.9.zip</file_name>
     <icon>https://gisvn.github.io/data/layout/icon.png</icon>
     <author_name><![CDATA[RS GIS]]></author_name>
-    <download_url>https://gisvn.github.io/data/layout/RS_GIS_Forest.1.2.2.8.zip</download_url>
+    <download_url>https://gisvn.github.io/data/layout/RS_GIS_Forest.1.2.2.9.zip</download_url>
     <uploaded_by><![CDATA[RS GIS]]></uploaded_by>
-    <create_date>2026-12-26T13:48:22Z</create_date>
-    <update_date>2026-12-26T13:48:22Z</update_date>
+    <create_date>2026-12-26T14:54:44Z</create_date>
+    <update_date>2026-12-26T14:54:44Z</update_date>
     <experimental>False</experimental>
     <deprecated>False</deprecated>
     <tracker>https://gisvn.github.io/data/layout</tracker>
@@ -25,8 +25,8 @@
     <rating_votes>0</rating_votes>
     <external_dependencies></external_dependencies>
     <server>False</server>
-    <changelog><![CDATA[Cập nhập tính năng chia khung bản đồ để rà soát hiện trạng]]></changelog>
-    <sha256>cf6b68438f9e0f7f9dec03cbf175a1c843792671c4a7c77aefb1885a6a691215</sha256>
+    <changelog><![CDATA[Cập nhập tính năng AI xử lý bản đồ]]></changelog>
+    <sha256>1f8d91728d62cb944c99c09fe8c4d67d1722f2e98fb93eb2748ac08dd4c3424d</sha256>
     <python_tags>cp311,cp312</python_tags>
   </pyqgis_plugin>
 </plugins>
